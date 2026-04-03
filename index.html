@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR" style="background-color: black;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bancodedados.com.br</title>
+</head>
+<body>
+    <center>
+    <fieldset style="color: white;">
+    <h1 style="background-color:blueviolet; color: white;">Banco de Dados</h1>
+    </fieldset>
+    <br>
+    </center>
+    <center>
+        <img src="https://i.pinimg.com/1200x/f2/0e/d5/f20ed50657f536e919288c81fa8b688b.jpg" alt="bdd"; width="300px" style="border-radius: 5%;">
+    </center>
+    <center>
+        <h2 style="color: white;">O que é Banco de Dados?</h2>
+        <P style="color: white;">
+        Um <strong style="color: blueviolet;">Banco de dados (ou database)</strong> é, de forma simples, uma coleção organizada de 
+        <br>
+        informações 
+        que podem ser facilmente acessadas, gerenciadas e atualizadas.
+        <br>
+        Pense nele como um <strong style="color: blueviolet;">arquivo digital super inteligente.</strong>  Em vez de pastas de papel bagunçadas, você tem 
+        <br>
+        uma estrutura que permite encontrar qualquer dado em milissegundos.
+        </P>
+    </center>
+    <br>
+    <center>
+        <h2 style="color: white;">Dois tipos principais que você vai encontrar:</h2>
+        <h2 style="color: white;"><strong style="color: blueviolet;">Relacionais (SQL)</strong></h2>
+        <img src="https://i.pinimg.com/736x/c4/81/a0/c481a0094a4626e76354bba35fcb03bd.jpg" alt="sql" width="300px" style="border-radius: 5%;">
+        <p style="color: white;">
+        São os mais comuns. Organizam os dados em tabelas (como planilhas de Excel) que se conectam entre si. São ótimos para dados 
+        <br>
+        estruturados e que exigem muita segurança (como sistemas bancários).
+        <br>
+        Exemplos:<strong style="color: blueviolet;">MySQL, PostgreSQL, SQL Server.</strong>
+        </p>
+    </center>
+    <br>
+    <center>
+        <h2 style="color: white;"><strong style="color: blueviolet;">Não Relacionais (NoSQL)</strong></h2>
+        <img src="https://www.gtech.com.tr/wp-content/uploads/2020/11/nosql-nedir-1.png" alt="nosql" width="300px" style="border-radius: 5%;">
+        <p style="color: white;">
+        São mais flexíveis e não usam tabelas rígidas. Guardam os dados como documentos, listas ou gráficos. São ideais para 
+        <br>
+        grandes volumes de dados variados (como redes sociais ou carrinhos de compras).
+        <br>
+        Exemplos:<strong style="color: blueviolet;">MongoDB, Cassandra, Redis.</strong>
+        </p>
+    </center>
+    <br>
+    <center>
+        <h2 style="color: white;">Para que servem na prática?</h2>
+        <img src="https://i.pinimg.com/736x/8a/56/0b/8a560b91688f7d9a3005a5808b8cc538.jpg" alt="praticasql" width="300px" style="border-radius: 5%;">
+        <p style="color: white;">
+        <strong>Sites/Apps:</strong>Para guardar seu login, senha e histórico.
+        <br>
+        <strong>Empresas:</strong>Para controlar estoque, vendas e clientes.
+        <br>
+        <strong>Governo:</strong>Para gerenciar registros de cidadãos, impostos e saúde. 
+        </p>
+        <h2 style="color: white;">Estrutura (onde os dados moram)</h2>
+        <p style="color: white;">Para entender banco de dados na prática, o melhor é visualizar como a informação sai da tela do seu celular e 
+        <br>
+        chega ao "arquivo" do sistema.
+        <br>
+        <strong style="color:  rgb(226, 162, 43);">Imagine que você está criando um cadastro para um App de Delivery:</strong>
+        <br>
+        <img src="https://i.pinimg.com/736x/36/29/2a/36292a1dcf5e67490cbf438673128f75.jpg" alt="delivery" width="300px" style="border-radius: 5%;">
+        <br>
+        Na prática, você não salva tudo em um arquivo de texto solto. Você usa <strong style="color:  rgb(226, 162, 43);">Tabelas.</strong>
+        <br>
+        <strong style="color: rgb(226, 162, 43);">Tabela Usuarios</strong>:Colunas para ID, Nome, E-mail e Senha.
+        <br>
+        <strong style="color:  rgb(226, 162, 43);">Tabela Pedidos</strong>:Colunas para ID_Pedido, Data, Valor e ID_Usuario (para saber de quem é o pedido). 
+       </p>
+    </center>
+    <center>
+        <h2 style="color: white;">A Linguagem (Como você fala com o banco)</h2>
+        <p style="color: white;">Para interagir com esses dados, usamos o SQL (Structured Query Language). Os comandos práticos mais comuns são: 
+        <br>
+        <br>
+        <strong style="color: rgb(226, 162, 43);">INSERT (Criar)</strong>:Quando o usuário se cadastra.
+        <br>
+        INSERT INTO Usuarios (nome, email) VALUES ('João', 'joao@email.com');
+        <br>
+        <br>
+        <strong style="color: rgb(226, 162, 43);">SELECT (Ler)</strong>: Quando o app precisa mostrar os dados do perfil.
+        <br>
+        SELECT * FROM Usuarios WHERE id = 1;
+        <br>
+        <br>
+        <strong style="color: rgb(226, 162, 43);">UPDATE (Atualizar)</strong>:Quando o usuário muda o endereço.
+        <br>
+        UPDATE Usuarios SET endereco = 'Rua Nova, 10' WHERE id = 1;
+        <br>
+        <br>
+        <strong style="color: rgb(226, 162, 43);">DELETE (Remover)</strong>:Quando o usuário exclui a conta. 
+        </p>
+    </center>
+
+    <fieldset style="background-color: white;">
+    <center>
+        <img src="https://iema.ma.gov.br/wp-content/uploads/2022/08/Sem-titulo-1-2-1024x206.png" alt="iema" width="500px" style="border-radius: 5%;">
+    </center>
+    </fieldset>
+</body>
+</html>
